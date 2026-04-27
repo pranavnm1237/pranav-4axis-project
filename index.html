@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4-Axis 3D Printing Project</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: white;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  background: #020617;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  color: #38bdf8;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: #38bdf8;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  margin-top: 30px;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>4-Axis Printing</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#results">Results</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <h2>4-Axis 3D Printing</h2>
+  <p>Non-Planar Additive Manufacturing Project</p>
+  <p>Pranav N M | Mechanical Engineering</p>
+</div>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="card">
+    Development of a 4-axis material extrusion system 
+    enabling fully three-dimensional printing beyond planar layers.
+  </div>
+</section>
+
+<section id="problem">
+  <h2>Problem</h2>
+  <div class="grid">
+    <div class="card">Staircase effect</div>
+    <div class="card">Weak layer bonding</div>
+    <div class="card">Support structures needed</div>
+    <div class="card">Limited geometry</div>
+  </div>
+</section>
+
+<section id="solution">
+  <h2>Solution</h2>
+  <div class="card">
+    Introduced rotational A-axis enabling curved toolpaths 
+    and non-planar printing.
+  </div>
+</section>
+
+<section id="results">
+  <h2>Results</h2>
+  <div class="grid">
+    <div class="card">Smooth surfaces</div>
+    <div class="card">Reduced supports</div>
+    <div class="card">Better strength</div>
+    <div class="card">Successful curved prints</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Pranav N M</p>
+</footer>
+
+</body>
+</html>
